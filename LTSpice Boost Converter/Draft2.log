@@ -1,0 +1,14 @@
+LTspice 24.1.10 for Windows
+Circuit: C:\Users\avent\OneDrive\Documents\EE499-FYP\LTSpice Boost Converter\Draft2.net
+Start Time: Sun Jun 14 21:24:02 2026
+solver = Normal
+Maximum thread count: 16
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration for .op point succeeded.
+Total elapsed time: 0.178 seconds.
+
+Files loaded:
+C:\Users\avent\OneDrive\Documents\EE499-FYP\LTSpice Boost Converter\Draft2.net
+

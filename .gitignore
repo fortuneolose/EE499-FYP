@@ -9,3 +9,12 @@ desktop.ini
 # Auto-sync log (local to each machine)
 .sync_log.txt
 sync_fyp.log
+
+# KiCad local history (each .history folder is its own git repo; never track it)
+.history/
+
+# KiCad lock files (exist only while a project is open)
+*.lck
+
+# Stray nested clone of this repository
+/EE499-FYP/

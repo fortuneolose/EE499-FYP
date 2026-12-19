@@ -1,75 +1,43 @@
-LTspice 24.1.3 for Windows
-Circuit: C:\Users\avent\Documents\EE499-FYP\LTSpice Boost Converter\LTC1871_Validated_Final_Fixed_V2.net
-Start Time: Wed May 13 15:39:15 2026
-solver = Alternate
+LTspice 24.1.10 for Windows
+Circuit: C:\Users\avent\OneDrive\Documents\EE499-FYP\LTSpice Boost Converter\LTC1871_Validated_Final_Fixed_V2.net
+Start Time: Fri Sep 25 19:34:28 2026
+solver = Normal
 Maximum thread count: 16
 tnom = 27
 temp = 27
 method = trap
-Direct Newton iteration failed to find .op point.  (Use ".option noopiter" to skip.)
-Starting Gmin stepping
-Gmin = 10
-Gmin = 1.07374
-Gmin = 0.115292
-Gmin = 0.0123794
-Gmin = 0.00132923
-Gmin = 0.000142725
-Gmin = 1.5325e-05
-Gmin = 1.6455e-06
-Gmin = 1.76685e-07
-Gmin = 1.89714e-08
-Gmin = 2.03704e-09
-Gmin = 2.18725e-10
-Gmin = 2.34854e-11
-Gmin = 2.52173e-12
-Gmin = 2.70769e-13
-Gmin = 0
-Gmin stepping succeeded in finding the operating point.
-
-Changing Tseed to 7.8125e-10
-Changing Tseed to 7.8125e-12
-Changing Tseed to 7.8125e-09
-Changing Tseed to 7.8125e-13
-Changing Tseed to 7.8125e-08
-Changing Tseed to 7.8125e-14
-Changing Tseed to 7.8125e-07
-Changing Tseed to 7.8125e-15
-Changing Tseed to 7.8125e-06
-Changing Tseed to 7.8125e-16
-Changing Tseed to 7.8125e-05
-Changing Tseed to 7.8125e-17
-Changing Tseed to 1e-17
-Total elapsed time: 26.893 seconds.
+Direct Newton iteration for .op point succeeded.
+Total elapsed time: 7.184 seconds.
 
 Files loaded:
-C:\Users\avent\Documents\EE499-FYP\LTSpice Boost Converter\LTC1871_Validated_Final_Fixed_V2.net
+C:\Users\avent\OneDrive\Documents\EE499-FYP\LTSpice Boost Converter\LTC1871_Validated_Final_Fixed_V2.net
 C:\Users\avent\AppData\Local\LTspice\lib\cmp\standard.dio
 C:\Users\avent\AppData\Local\LTspice\lib\cmp\standard.bjt
 C:\Users\avent\AppData\Local\LTspice\lib\cmp\standard.mos
 C:\Users\avent\AppData\Local\LTspice\lib\sub\LTC1871.sub
 
-Vout_before: AVG(V(OUT))=12.1976171052 FROM 0.004 TO 0.005
-Vout_after: AVG(V(OUT))=12.1951278241 FROM 0.006 TO 0.007
-Vout_droop: MIN(V(OUT))=11.9797754288 FROM 0.0051 TO 0.0054
-Vout_droop_mV: (Vout_before-Vout_droop)*1000=217.841676401
-Vout_droop_pct: (Vout_before-Vout_droop)/Vout_before*100=1.78593633923
-Vout_recovery: TIME=0.00503736255789 at 0.00503736255789
-Vout_ripple: PP(V(OUT))=0.0274572372437 FROM 0.006 TO 0.007
-Vout_ripple_mV: Vout_ripple*1000=27.4572372437
-IL_peak: MAX(I(L1))=3.35573196411 FROM 0.004 TO 0.005
-Pin: AVG(V(IN)*(-I(V1)))=28.2479780954 FROM 0.006 TO 0.007
-Pout: AVG(V(OUT)*I(I1))=24.3902556481 FROM 0.006 TO 0.007
-Eff: Pout/Pin*100=86.343367889
-Iin_avg: AVG(I(L1))=3.52559837952 FROM 0.006 TO 0.007
-P_D1: AVG(V(SW)-V(OUT))*I(D1)=1.0537064797 FROM 0.006 TO 0.007
-P_M1: AVG(V(SW)*Id(M1))=0.136460926319 FROM 0.006 TO 0.007
-P_L1: AVG(I(L1)*I(L1)*0.014)=0.174894101724 FROM 0.006 TO 0.007
-P_loss_total: Pin-Pout=3.85772244729
-P_M2: AVG(V(n007, in)*Id(M2))=0.35541931776 FROM 0.006 TO 0.007
-I_total_in: AVG(-I(V1))=3.53099883941 FROM 0.006 TO 0.007
-I_L1_avg: AVG(I(L1))=3.52559837952 FROM 0.006 TO 0.007
-V_IN_avg: AVG(V(IN))=7.99999643967 FROM 0.006 TO 0.007
-I_R9: AVG(I(R9))=-1.33443052465e-11 FROM 0.006 TO 0.007
-I_R10: AVG(I(R10))=1.4700386587e-11 FROM 0.006 TO 0.007
-P_R5: AVG(I(R5)*I(R5)*5.36)=67.1586463937 FROM 0.006 TO 0.007
-I_Cin_rms: RMS(I(Cin))=7.53002816982e-05 FROM 0.006 TO 0.007
+vout_before: AVG(V(OUT))=12.1963586408 FROM 0.004 TO 0.005
+vout_after: AVG(V(OUT))=12.1980872435 FROM 0.006 TO 0.007
+vout_droop: MIN(V(OUT))=12.0899858475 FROM 0.0051 TO 0.0054
+vout_droop_mv: (Vout_before-Vout_droop)*1000=106.37279331
+vout_droop_pct: (Vout_before-Vout_droop)/Vout_before*100=0.872168459808
+vout_recovery: TIME=0.00503283639346 at 0.00503283639346
+vout_ripple: PP(V(OUT))=0.171614646912 FROM 0.006 TO 0.007
+vout_ripple_mv: Vout_ripple*1000=171.614646912
+il_peak: MAX(I(L1))=3.55058717728 FROM 0.004 TO 0.005
+pin: AVG(V(IN)*(-I(V1)))=27.3222269334 FROM 0.006 TO 0.007
+pout: AVG(V(OUT)*I(I1))=24.3961744869 FROM 0.006 TO 0.007
+eff: Pout/Pin*100=89.2905784962
+iin_avg: AVG(I(L1))=2.8411605214 FROM 0.006 TO 0.007
+p_d1: AVG(V(SW)-V(OUT))*I(D1)=1.01503694143 FROM 0.006 TO 0.007
+p_m1: AVG(V(SW)*Id(M1))=0.0910631280246 FROM 0.006 TO 0.007
+p_l1: AVG(I(L1)*I(L1)*0.014)=0.123298268033 FROM 0.006 TO 0.007
+p_loss_total: Pin-Pout=2.92605244654
+p_m2: AVG(V(n007, in)*Id(M2))=0.243540036902 FROM 0.006 TO 0.007
+i_total_in: AVG(-I(V1))=2.84606623783 FROM 0.006 TO 0.007
+i_l1_avg: AVG(I(L1))=2.8411605214 FROM 0.006 TO 0.007
+v_in_avg: AVG(V(IN))=9.59999713602 FROM 0.006 TO 0.007
+i_r9: AVG(I(R9))=-1.5254444424e-11 FROM 0.006 TO 0.007
+i_r10: AVG(I(R10))=1.6881724318e-11 FROM 0.006 TO 0.007
+p_r5: AVG(I(R5)*I(R5)*5.36)=47.3557309192 FROM 0.006 TO 0.007
+i_cin_rms: RMS(I(Cin))=6.84429543396e-05 FROM 0.006 TO 0.007
